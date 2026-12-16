@@ -3,19 +3,19 @@ export libmlx, mlx_mlx_h
 
 using OpenMPI_jll
 JLLWrappers.@generate_wrapper_header("MLX")
-JLLWrappers.@declare_library_product(libmlx, "@rpath/libmlx.dylib")
 JLLWrappers.@declare_file_product(mlx_mlx_h)
+JLLWrappers.@declare_library_product(libmlx, "@rpath/libmlx.dylib")
 function __init__()
     JLLWrappers.@generate_init_header(OpenMPI_jll)
+    JLLWrappers.@init_file_product(
+        mlx_mlx_h,
+        "include/mlx/mlx.h",
+    )
+
     JLLWrappers.@init_library_product(
         libmlx,
         "lib/libmlx.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_file_product(
-        mlx_mlx_h,
-        "include/mlx/mlx.h",
     )
 
     JLLWrappers.@generate_init_footer()

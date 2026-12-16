@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("MLX")
-JLLWrappers.@generate_main_file("MLX", UUID("f64cf55a-5a53-5b8c-8e0c-ce6c538bc415"))
+JLLWrappers.@generate_main_file("MLX", Base.UUID("f64cf55a-5a53-5b8c-8e0c-ce6c538bc415"))
 end  # module MLX_jll
