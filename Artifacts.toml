@@ -5,7 +5,7 @@ os = "macos"
 
     [[MLX.download]]
     sha256 = "cea8d8e3c3282a5cf4a22dd0b6129656a783e33a9420744168ecb347cac40a8f"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.aarch64-apple-darwin.tar.gz"
 [[MLX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "70d946c14fb4fb9c5c18fae0d8113ece5417a20713f4fad64d3b7e641612f41b"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.aarch64-linux-gnu-cxx11.tar.gz"
 [[MLX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -25,7 +25,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "59290617ee7c71e6aeb55a11138a06d39d94e9e0dddfa14272dd1f5d20e962cf"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.aarch64-linux-musl-cxx11.tar.gz"
 [[MLX]]
 arch = "aarch64"
 git-tree-sha1 = "62831090668d16ac55dc16caf83003ca9a0e8f8c"
@@ -33,7 +33,7 @@ os = "freebsd"
 
     [[MLX.download]]
     sha256 = "b6ecae81d3bfeed773a984b3a50c3f3c61d37e6f3452035ded2d458528df15d2"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-unknown-freebsd.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.aarch64-unknown-freebsd.tar.gz"
 [[MLX]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -44,7 +44,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "2945ec83342c8377c0b21b93d0a53036badf0b2d4edf15fa706ad0a69704b308"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[MLX]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -55,7 +55,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "b6a970713de54ebd521236c34dd701e1fc70d82ea0543d7fa1fbfbe4b35ec27e"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[MLX]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -66,7 +66,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "c80badb59eca5d693e0d4e430da2c7b9b72861822bda45b9a343c9664ac196fc"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[MLX]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -77,7 +77,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "5fd80f399271487a984a4896718146c76ef85f627304aa0155f9ca4fb9772be3"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[MLX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -87,7 +87,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "cd24684823440f8464eed07b51b15d82b919e884f3844e563bdcab450e6ff91e"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.i686-linux-gnu-cxx11.tar.gz"
 [[MLX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -97,16 +97,16 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "74121c2066b9b1a8aaec0014d827a518ebd4f9411493e80520f9824f25cebb13"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.i686-linux-musl-cxx11.tar.gz"
 [[MLX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "eb5eacb8790a85731ad5d85d520deff4631958df"
+git-tree-sha1 = "215cb28aa2210368e6dc81011ae6a0c681b1ef2f"
 os = "windows"
 
     [[MLX.download]]
-    sha256 = "245f62a95b2fb6596ad33afa7f9150be754a15f1f740ba4923465d8519c92c20"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "127077af7e7d8084373a51029204c92874ec21f7db1378019226de8f47249348"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.i686-w64-mingw32-cxx11.tar.gz"
 [[MLX]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -116,7 +116,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "96353ba2e3dac4925c55ab88185aae5a1a68069d8ccf393b2fe4a4e6ac09d670"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[MLX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -126,7 +126,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "654349b4465b5d8b06a4fad7d39fa43bc41f7961c285ff6ce05b8c0c1c25b21e"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.riscv64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.riscv64-linux-gnu-cxx11.tar.gz"
 [[MLX]]
 arch = "x86_64"
 git-tree-sha1 = "2535204230e029d0c910a345bf54820720616c98"
@@ -134,7 +134,7 @@ os = "macos"
 
     [[MLX.download]]
     sha256 = "5fdbdc1f168500c6a709f97e4f900e7ec021b766b2a98c33fd594fd426c24a4a"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.x86_64-apple-darwin.tar.gz"
 [[MLX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -144,7 +144,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "8c574977b17fda93eaa05effb9ac3513be3bb60a71926528637d94299de2b570"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.x86_64-linux-gnu-cxx11.tar.gz"
 [[MLX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -154,7 +154,7 @@ os = "linux"
 
     [[MLX.download]]
     sha256 = "f75b367e169330ac019246b0b11f8f0b37731d31d26b6960941383c2f5200585"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.x86_64-linux-musl-cxx11.tar.gz"
 [[MLX]]
 arch = "x86_64"
 git-tree-sha1 = "870f0480870d604791aae9ebd85fca2c5acdd39a"
@@ -162,13 +162,13 @@ os = "freebsd"
 
     [[MLX.download]]
     sha256 = "d0124b790ed679598bff5417b02d516a88eabccd7bf9590411924526e70e6344"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-unknown-freebsd.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.x86_64-unknown-freebsd.tar.gz"
 [[MLX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7f921d8e9371696a00f37ccb4aed602d690340a8"
+git-tree-sha1 = "240acf89cbb60c49eb1ff06e237b6dec99fe4abd"
 os = "windows"
 
     [[MLX.download]]
-    sha256 = "f860b44fcc9d4f9848043080e1aeba2b85956cde2abe9e3ce517e8068b518112"
-    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "a3d34dd4ed971f82fcb7a2b80bcbedc0e657f548e103878eae3806c6488c3a60"
+    url = "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+1/MLX.v0.32.4.x86_64-w64-mingw32-cxx11.tar.gz"
